@@ -1,0 +1,22 @@
+[
+    {
+        "skenario_tfidf": "Tanpa Stemming + class_weight=balanced (Default)",
+        "cv_5fold_f1": 76.17,
+        "val_f1_macro": 75.75
+    },
+    {
+        "skenario_tfidf": "Tanpa Stemming + Tanpa class_weight",
+        "cv_5fold_f1": 76.36,
+        "val_f1_macro": 78.59
+    },
+    {
+        "skenario_tfidf": "Dengan Kata Dasar (Stemming) + class_weight=balanced",
+        "cv_5fold_f1": 75.67,
+        "val_f1_macro": 77.21
+    },
+    {
+        "skenario_tfidf": "Dengan Kata Dasar (Stemming) + Tanpa class_weight",
+        "cv_5fold_f1": 75.61,
+        "val_f1_macro": 78.66
+    }
+]

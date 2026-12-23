@@ -1,0 +1,50 @@
+[
+    {
+        "epoch": 1,
+        "train_loss": 0.983019,
+        "val_loss": 0.755578,
+        "val_accuracy": 0.653333,
+        "val_f1_macro": 0.657612,
+        "is_best_checkpoint": true,
+        "max_len": 128,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "dropout": 0.2
+    },
+    {
+        "epoch": 2,
+        "train_loss": 0.725294,
+        "val_loss": 0.560824,
+        "val_accuracy": 0.8,
+        "val_f1_macro": 0.796033,
+        "is_best_checkpoint": true,
+        "max_len": 128,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "dropout": 0.2
+    },
+    {
+        "epoch": 3,
+        "train_loss": 0.557634,
+        "val_loss": 0.423197,
+        "val_accuracy": 0.773333,
+        "val_f1_macro": 0.771212,
+        "is_best_checkpoint": false,
+        "max_len": 128,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "dropout": 0.2
+    },
+    {
+        "epoch": 4,
+        "train_loss": 0.470179,
+        "val_loss": 0.407808,
+        "val_accuracy": 0.813333,
+        "val_f1_macro": 0.80676,
+        "is_best_checkpoint": true,
+        "max_len": 128,
+        "learning_rate": 2e-05,
+        "weight_decay": 0.01,
+        "dropout": 0.2
+    }
+]

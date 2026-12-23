@@ -1,0 +1,44 @@
+[
+    {
+        "kernel_config": "SVC (Kernel Sigmoid, Balanced)",
+        "cv_5fold_f1": 77.36,
+        "val_accuracy": 81.33,
+        "val_f1_macro": 80.68,
+        "time_sec": 0.53
+    },
+    {
+        "kernel_config": "SVC (Kernel Linear, Balanced)",
+        "cv_5fold_f1": 77.06,
+        "val_accuracy": 81.33,
+        "val_f1_macro": 80.37,
+        "time_sec": 2.68
+    },
+    {
+        "kernel_config": "LinearSVC (Kernel Linear, Balanced)",
+        "cv_5fold_f1": 76.17,
+        "val_accuracy": 76.0,
+        "val_f1_macro": 75.75,
+        "time_sec": 3.27
+    },
+    {
+        "kernel_config": "SVC (Kernel RBF, Balanced)",
+        "cv_5fold_f1": 74.83,
+        "val_accuracy": 82.67,
+        "val_f1_macro": 81.93,
+        "time_sec": 2.8
+    },
+    {
+        "kernel_config": "SVC (Kernel Poly deg=2, Balanced)",
+        "cv_5fold_f1": 70.77,
+        "val_accuracy": 80.0,
+        "val_f1_macro": 77.91,
+        "time_sec": 2.68
+    },
+    {
+        "kernel_config": "SVC (Kernel Poly deg=3, Balanced)",
+        "cv_5fold_f1": 51.79,
+        "val_accuracy": 70.67,
+        "val_f1_macro": 66.76,
+        "time_sec": 0.7
+    }
+]
