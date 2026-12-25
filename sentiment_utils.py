@@ -41,7 +41,7 @@ NEG_GUARD_PATTERNS: list[str] = [
     r"kebal\s*asap",
     r"\b(?:kiriman|hadiah|eksport?|hantar|airdrop|sumbangan)\s+(?:kabut\s+)?(?:asap(?:nya)?|jerebu(?:nya)?|haze)\b",
     r"\b(?:terima\s*kasih|terimakasih|makasih|thank\s*you|thanks|tq)\b[^.!?\n]{0,30}\b(?:atas|untuk|for|sebab|kerana|karena|bagi|hantar)\s+(?:kiriman\s+|hadiah\s+|wisata\s+|the\s+|this\s+|all\s+the\s+|amazing\s+|free\s+)?(?:kabut\s+)?(?:asap(?:nya)?|jerebu(?:nya)?|haze)\b",
-    r"\b(?:terima\s*kasih|terimakasih|makasih|thank\s*you|thanks|tq)\s+(?:indon\w*|pemerintah|presiden)\b[^.!?\n]{0,40}\b(?:asap(?:nya)?|jerebu(?:nya)?|haze|kebakaran|karhutla)\b",
+    r"\b(?:terima\s*kasih|terimakasih|makasih|thank\s*you|thanks|tq)\s+indon\w*\b[^.!?\n]{0,40}\b(?:asap(?:nya)?|jerebu(?:nya)?|haze)\b",
     r"\bindon\b[^.!?\n]{0,35}\b(?:asap(?:nya)?|jerebu(?:nya)?|haze)\b",
     r"\bstress\b",
     r"\bstres\b",
