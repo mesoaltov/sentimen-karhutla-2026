@@ -1055,8 +1055,8 @@ elif menu == "Live Testing Prediksi":
     st.markdown(
         """
         <div class="page-head">
-            <div class="main-title">Pengujian Prediksi Sentimen Langsung</div>
-            <div class="sub-title">Uji performa inferensi langsung model terhadap kalimat opini kebencanaan karhutla secara real-time</div>
+            <div class="main-title">Uji Sentimen Langsung</div>
+            <div class="sub-title">Uji performa model prediksi sentimen secara real-time</div>
         </div>
         """,
         unsafe_allow_html=True,
@@ -1179,9 +1179,9 @@ elif menu == "Live Testing Prediksi":
 
     with col_in:
         with st.container(border=True):
-            st.markdown("#### Masukkan Kalimat Opini")
+            st.markdown("#### Masukkan Kalimat ")
             user_input = st.text_area(
-                "Ketik kalimat dalam Bahasa Indonesia, Melayu, atau Inggris:",
+                "Tuliskan kalimat opini kamu terkait karhutla:",
                 placeholder="",
                 height=160,
                 key="live_input_text",
@@ -1259,7 +1259,6 @@ elif menu == "Panduan Penggunaan":
         """
         <div class="page-head">
             <div class="main-title">Panduan Penggunaan</div>
-            <div class="sub-title">Ringkasan singkat mengenai fungsi setiap halaman pada aplikasi ini</div>
         </div>
         """,
         unsafe_allow_html=True,
@@ -1271,9 +1270,6 @@ elif menu == "Panduan Penggunaan":
             "Aplikasi ini memetakan opini publik terkait krisis kabut asap kebakaran hutan dan lahan (karhutla) 2026 "
             "di media sosial X dalam tiga bahasa (Indonesia, Melayu, dan Inggris) ke dalam tiga kategori sentimen: "
             "**Positif**, **Netral**, dan **Negatif**."
-        )
-        st.caption(
-            "Navigasi: Klik tombol di bawah setiap kartu, atau gunakan menu di sisi kiri (pada layar HP, ketuk ikon '>' di pojok kiri atas)."
         )
 
     st.markdown("<div style='height: 0.5rem;'></div>", unsafe_allow_html=True)

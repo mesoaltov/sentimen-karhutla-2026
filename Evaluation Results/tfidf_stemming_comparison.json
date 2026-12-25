@@ -1,22 +1,22 @@
 [
     {
         "skenario_tfidf": "Tanpa Stemming + class_weight=balanced (Default)",
-        "cv_5fold_f1": 76.17,
-        "val_f1_macro": 75.75
+        "cv_5fold_f1": 75.16,
+        "val_f1_macro": 80.19
     },
     {
         "skenario_tfidf": "Tanpa Stemming + Tanpa class_weight",
-        "cv_5fold_f1": 76.36,
-        "val_f1_macro": 78.59
+        "cv_5fold_f1": 74.58,
+        "val_f1_macro": 79.99
     },
     {
         "skenario_tfidf": "Dengan Kata Dasar (Stemming) + class_weight=balanced",
-        "cv_5fold_f1": 75.67,
-        "val_f1_macro": 77.21
+        "cv_5fold_f1": 74.6,
+        "val_f1_macro": 81.72
     },
     {
         "skenario_tfidf": "Dengan Kata Dasar (Stemming) + Tanpa class_weight",
-        "cv_5fold_f1": 75.61,
-        "val_f1_macro": 78.66
+        "cv_5fold_f1": 74.49,
+        "val_f1_macro": 81.72
     }
 ]

@@ -1,9 +1,9 @@
 {
     "device_mbert": "cpu",
-    "svm_linear_train_sec": 3.27,
+    "svm_linear_train_sec": 2.48,
     "svm_full_pipeline_sec": 22.0,
     "mbert_epochs": 4,
-    "mbert_total_train_sec": 1207.0,
-    "mbert_total_train_readable": "20 menit 7 detik",
-    "mbert_avg_epoch_sec": 301.75
+    "mbert_total_train_sec": 826.82,
+    "mbert_total_train_readable": "13 menit 46 detik",
+    "mbert_avg_epoch_sec": 206.71
 }

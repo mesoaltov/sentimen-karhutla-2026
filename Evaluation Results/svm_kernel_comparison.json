@@ -1,44 +1,44 @@
 [
     {
-        "kernel_config": "SVC (Kernel Sigmoid, Balanced)",
-        "cv_5fold_f1": 77.36,
-        "val_accuracy": 81.33,
-        "val_f1_macro": 80.68,
-        "time_sec": 0.53
+        "kernel_config": "LinearSVC (Kernel Linear, Balanced)",
+        "cv_5fold_f1": 75.16,
+        "val_accuracy": 80.0,
+        "val_f1_macro": 80.19,
+        "time_sec": 2.48
     },
     {
         "kernel_config": "SVC (Kernel Linear, Balanced)",
-        "cv_5fold_f1": 77.06,
-        "val_accuracy": 81.33,
-        "val_f1_macro": 80.37,
-        "time_sec": 2.68
+        "cv_5fold_f1": 75.1,
+        "val_accuracy": 78.67,
+        "val_f1_macro": 77.97,
+        "time_sec": 1.99
     },
     {
-        "kernel_config": "LinearSVC (Kernel Linear, Balanced)",
-        "cv_5fold_f1": 76.17,
-        "val_accuracy": 76.0,
-        "val_f1_macro": 75.75,
-        "time_sec": 3.27
+        "kernel_config": "SVC (Kernel Sigmoid, Balanced)",
+        "cv_5fold_f1": 75.06,
+        "val_accuracy": 80.0,
+        "val_f1_macro": 79.7,
+        "time_sec": 0.41
     },
     {
         "kernel_config": "SVC (Kernel RBF, Balanced)",
-        "cv_5fold_f1": 74.83,
-        "val_accuracy": 82.67,
-        "val_f1_macro": 81.93,
-        "time_sec": 2.8
+        "cv_5fold_f1": 72.81,
+        "val_accuracy": 80.0,
+        "val_f1_macro": 79.74,
+        "time_sec": 2.08
     },
     {
         "kernel_config": "SVC (Kernel Poly deg=2, Balanced)",
-        "cv_5fold_f1": 70.77,
-        "val_accuracy": 80.0,
-        "val_f1_macro": 77.91,
-        "time_sec": 2.68
+        "cv_5fold_f1": 64.74,
+        "val_accuracy": 74.67,
+        "val_f1_macro": 72.53,
+        "time_sec": 2.18
     },
     {
         "kernel_config": "SVC (Kernel Poly deg=3, Balanced)",
-        "cv_5fold_f1": 51.79,
-        "val_accuracy": 70.67,
-        "val_f1_macro": 66.76,
-        "time_sec": 0.7
+        "cv_5fold_f1": 43.48,
+        "val_accuracy": 56.0,
+        "val_f1_macro": 46.89,
+        "time_sec": 0.53
     }
 ]
